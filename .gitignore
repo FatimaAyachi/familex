@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.vscode/
+data/raw/*
+data/pages/*
+data/processed/*
+!data/**/.gitkeep
